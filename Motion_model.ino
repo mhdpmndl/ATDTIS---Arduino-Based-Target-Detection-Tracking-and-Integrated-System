@@ -8,7 +8,7 @@ Servo Servo2; // Launcher azimuth Servo
 Servo Servo3; // Launcher reloader
 
 // GEOMETRY
-const float LAUNCHER_OFFSET = -10.0; // 10 cm to the left of the radar (x = -10 cm)
+const float LAUNCHER_OFFSET = 10.0; // 10 cm to the right of the radar (x = 10 cm)
 
 // DATA & STATE VARIABLES
 long distance = -1;
